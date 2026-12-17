@@ -61,11 +61,6 @@
     [
       {
         "contributionCount": 0,
-        "date": "2025-12-17",
-        "weekday": 3
-      },
-      {
-        "contributionCount": 0,
         "date": "2025-12-18",
         "weekday": 4
       },
@@ -1987,6 +1982,11 @@
         "contributionCount": 4,
         "date": "2026-12-16",
         "weekday": 3
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-17",
+        "weekday": 4
       }
     ]
   ],
