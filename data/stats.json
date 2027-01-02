@@ -61,11 +61,6 @@
     [
       {
         "contributionCount": 0,
-        "date": "2026-01-02",
-        "weekday": 5
-      },
-      {
-        "contributionCount": 0,
         "date": "2026-01-03",
         "weekday": 6
       }
@@ -1987,13 +1982,18 @@
         "contributionCount": 0,
         "date": "2027-01-01",
         "weekday": 5
+      },
+      {
+        "contributionCount": 0,
+        "date": "2027-01-02",
+        "weekday": 6
       }
     ]
   ],
   "current": {
-    "length": 7,
-    "start": "2026-12-25",
-    "end": "2026-12-31"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest": {
     "length": 13,
